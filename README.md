@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AnjaliDyeing — E-commerce Website
+
+Premium textile dyeing services website for **AnjaliDyeing**, with units in **Okhla, Delhi** and **Noida**.
+
+Inspired by [Locofast](https://locofast.com) — clean B2B marketplace style for textile services.
+
+## Features
+
+- **Homepage** — Hero, stats, popular services, features, CTAs
+- **Services Catalog** — Filter by category (fabrics, buttons, threads, garments, samples)
+- **Service Detail Pages** — Full info, pricing, MOQ, add to cart
+- **Shopping Cart** — Add services, adjust quantities, submit quote
+- **Quote Request Form** — Custom dyeing quote with all details
+- **Contact Page** — Okhla & Noida locations with maps
+- **About Page** — Company story and values
+
+## Services Offered
+
+- Fabric & Cloth Dyeing
+- Button Dyeing
+- Thread & Yarn Dyeing
+- Dress & Garment Dyeing
+- Sample & Lab-Dip Development
+- Custom Color Matching
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- Next.js 16 (App Router)
+- TypeScript
+- Tailwind CSS
+- Lucide React icons
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Customization
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Services & pricing**: Edit `src/data/services.ts`
+- **Office locations**: Edit `src/data/locations.ts`
+- **Contact details**: Update phone/email in `src/data/locations.ts` and components
