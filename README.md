@@ -1,8 +1,8 @@
-# AnjaliDyeing — E-commerce Website
+#  E-commerce Website
 
 Premium textile dyeing services website for **AnjaliDyeing**, with units in **Okhla, Delhi** and **Noida**.
 
-Inspired by [Locofast](https://locofast.com) — clean B2B marketplace style for textile services.
+Clean B2C marketplace style for textile services.
 
 ## Features
 
